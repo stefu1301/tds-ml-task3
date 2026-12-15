@@ -1,0 +1,4 @@
+# Runtime dependencies for the Streamlit app
+numpy>=1.26
+pandas>=2.1
+streamlit>=1.36

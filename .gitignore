@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Generated synthetic data (reproducible from the generator)
+data/synthetic/*.csv
+data/synthetic/*.parquet
+data/synthetic/schema.json
